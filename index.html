@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <center>
+        <img src="https://64.media.tumblr.com/279153ab47128b9faa457c54f6c95f41/eeefaf306e48c98f-57/s2048x3072/40900ce6c6c77fff288e1802a78274bf7fcdc613.gifv" width="1040px">
+        <br><br></center>
+        
+        <title>Health Declaration Form</title>
+    </head>
+
+        
+        <font face="arial" color="blue">
+            <table border="1" height="250px" width="1040px" cellspacing="0" style="background-color: hsl(187, 100%, 98%); opacity: 0.95;">      
+            <form name="HDF" action="https://64.media.tumblr.com/141316f2ceb5169ce7d5e877ccf6fbe6/3a94c05a9bfa0f80-0a/s2048x3072/da85d860533cf0051517666186a06fb3644fb5d3.gifv">
+                <tr>
+                    <td>
+                        <strong><label for="name">NAME<font color="red">*</font></label></strong>
+                    </td>
+                    <td>
+                        <input type="text" id="name" placeholder="Enter full name here" minlength="3" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong><label for="age">AGE<font color="red">*</font></label></strong>
+                    </td>
+                    <td>
+                        <input type="number" id="age" placeholder="Enter age here" min="0" max="150" required>
+                    </td>
+                <tr>
+                    <td>
+                        <strong><label for="email">EMAIL ADDRESS</label></strong>
+                    </td>
+                    <td>
+                        <input type="email" id="email" placeholder="Enter email here" title="not required">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong><label for="mobnum">MOBILE NUMBER<font color="red">*</font></label></strong>
+                    </td>
+                    <td>
+                        <input type="tel" id="mobnum" minlength="11" maxlength="11" placeholder="Enter mobile number" pattern="[0]{1}[9]{1}[0-9]{9}" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong><label for="sex">SEX<font color="red">*</font></label></strong>
+                    </td>
+                    <td>
+                        <input type="radio" id="male" name="sex" required><label>Male</label>
+                            <input type="radio" id="female" name="sex" required><label>Female</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong><label for="region">REGION<font color="red">*</font></label></strong>
+                    </td>
+                    <td>   
+                        <select id="region" name="region" required>
+                            <option value="" disabled selected hidden>Select Region</option>
+                            <option value="region1">Region I - Ilocos Region</option>
+                            <option value="region2">Region II - Cagayan Valley</option>
+                            <option value="region3">Region III - Central Luzon</option>
+                            <option value="region4A">Region IV-A - CALABARZON</option>
+                            <option value="regionMimaropa">MIMAROPA Region</option>
+                            <option value="region5">Region V - Bicol Region</option>
+                            <option value="region6">Region VI - Western Visayas</option>
+                            <option value="region7">Region VII - Central Visayas</option>
+                            <option value="region8">Region VIII - Eastern Visayas</option>
+                            <option value="region9">Region IX - Zamboanga Peninsula</option>
+                            <option value="region10">Region X - Northern Mindanao</option>
+                            <option value="region11">Region XI - Davao Region</option>
+                            <option value="region12">Region XII - SOCCSKSARGEN</option>
+                            <option value="region13">Region XIII - CARAGA</option>
+                            <option value="regionNCR">NCR - National Capital Region</option>
+                            <option value="regionCAR">CAR - Cordillera Administrative Region</option>
+                            <option value="regionBARMM">BARMM - Bangsamoro Autonomous Region in Muslim Mindanao</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong><label for="temperature">TEMPERATURE(C)<font color="red">*</font></label></strong>
+                    </td>
+                    <td>
+                        <input type="number" id="temparature" placeholder="Enter current temperature" min="12" max="45" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td valign="top">
+                        <strong><label for="symptoms">ARE YOU EXPERIENCING ANY OF THESE SYMPTOMS?<br>
+                            (Check all that apply)<font color="red">*</font></label></strong>
+                    </td>
+                
+                    <td>
+                    <input type="checkbox" name="symptoms" id="foc" value="foc">    
+                    <label for="foc">Fever or Chills</label><br>
+                    
+                    <input type="checkbox" name="symptoms" id="cough" value="cough">    
+                    <label for="cough">Cough</label><br>
+                   
+                    <input type="checkbox" name="symptoms" id="sobodb" value="sobodb">    
+                    <label for="sobordb">Shortness of breath or difficulty breathing</label><br>
+                    
+                    <input type="checkbox" name="symptoms" id="fatigue" value="fatigue">    
+                    <label for="fatigue">Fatigue</label><br>
+                    
+                    <input type="checkbox" name="symptoms" id="moba" value="moba">    
+                    <label for="moba">Muscle or body aches</label><br>    
+
+                    <input type="checkbox" name="symptoms" id="headaches"  value="headaches">    
+                    <label for="headaches">Headaches</label><br>
+
+                    <input type="checkbox" name="symptoms" id="nlotos"  value="nlotos">    
+                    <label for="nlotos">New loss of taste or smell</label><br>
+
+                    <input type="checkbox" name="symptoms" id="sorethroat"  value="sorethroat">    
+                    <label for="sorethroat">Sore throat</label><br>
+
+                    <input type="checkbox" name="symptoms" id="corn"  value="corn">    
+                    <label for="corn">Congestion or runny nose</label><br>
+
+                    <input type="checkbox" name="symptoms" id="nov"  value="nov">    
+                    <label for="nov">Nausea or vomiting</label><br>
+
+                    <input type="checkbox" name="symptoms" id="diarrhea"  value="diarrhea">    
+                    <label for="diarrhea">Diarrhea</label><br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                    <strong><label for="id">Upload a government issued valid ID<font color="red">*</font></label></strong>
+                    </td>
+                    <td>
+                    <label for="img">Select image:</label>
+                    <input type="file" name="id" id="img" accept=".jpg, .jpeg, .png, .gif" title="Kindly upload jpg, jpeg and PNG files only!" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td><center><input type="submit"></center></td>
+                </tr>
+            </form>
+           
+        </table>
+    </font>
+    
+</body>
+</html>

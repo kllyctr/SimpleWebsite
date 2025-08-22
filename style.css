@@ -1,0 +1,14 @@
+body{
+    background-image: url(https://64.media.tumblr.com/f8985c2b508ae98cd46014060e50e2ed/13a66b09058e9f04-d1/s2048x3072/51d0beff46fd7636396002d870c3cfbaf6fb3713.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+table{
+    width: 100%;
+    height: 100%;
+    border-color: rgb(0, 0, 0);
+    align-items: center;
+    justify-content: center;
+}
